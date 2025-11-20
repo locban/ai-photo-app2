@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Airasia Image Creator",
+  "description": "An application that allows users to upload an image and select a prompt to generate a new, stylized image using AI.",
+  "requestFramePermissions": []
+}
